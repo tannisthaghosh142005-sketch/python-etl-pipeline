@@ -1,5 +1,4 @@
 # End-to-End Data Pipeline (ETL) using Python
-
 ## Overview
 This project implements a production-style ETL (Extract, Transform, Load) pipeline using Python.  
 It ingests real-world retail data from Kaggle, validates schema integrity, cleans and transforms raw records, loads trusted data into a relational database, and generates analytics and visual insights.
@@ -7,7 +6,6 @@ It ingests real-world retail data from Kaggle, validates schema integrity, clean
 The pipeline mirrors how data engineering teams convert raw, unreliable data into analytics-ready datasets.
 
 ---
-
 ## Business Problem
 Raw business data is often:
 - Incomplete
